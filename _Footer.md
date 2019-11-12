@@ -1,0 +1,1 @@
+[**Working with pasitR**](http://htmlpreview.github.io/?https://github.com/CWWhitney/pasitR/blob/master/vignettes/chill-yield-vignette.html) 
